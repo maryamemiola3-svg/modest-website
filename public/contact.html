@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | H&T Collections</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f3eb;
+            color: #3e2723;
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 20px 7%;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #795548;
+            font-size: 25px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: #3e2723;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #b08d57;
+        }
+
+        .banner {
+            background: #e8d9c7;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .banner h1 {
+            color: #795548;
+            font-size: 38px;
+        }
+
+        .contact-section {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 35px;
+            padding: 60px 8%;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            color: #795548;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            margin-top: 25px;
+        }
+
+        .info-box h3 {
+            color: #795548;
+            margin-bottom: 5px;
+        }
+
+        .contact-form label {
+            display: block;
+            font-weight: bold;
+            margin: 15px 0 5px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d5c4b2;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #795548;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .btn {
+            background: #795548;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: #3e2723;
+        }
+
+        .whatsapp {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        #response {
+            margin-top: 15px;
+            color: green;
+        }
+
+        footer {
+            background: #3e2723;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media(max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .contact-section {
+                grid-template-columns: 1fr;
+                padding: 40px 5%;
+            }
+        }
+
+        @media(max-width: 500px) {
+            .banner h1 {
+                font-size: 29px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">H&T Collections</h2>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you.</p>
+    </section>
+
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have questions about our products?
+                We are always happy to assist you.
+            </p>
+
+            <div class="info-box">
+                <h3>Our Location</h3>
+                <p>Abeokuta, Ogun State, Nigeria</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Phone Number</h3>
+                <p>09060290596 📞</p>
+            </div>
+            
+            <div class="info-box">
+                <h3>Email Address</h3>
+                <p>htcollections@gmail.com</p>
+            </div>
+            
+            <div class="info-box">
+                <h3>Delivery</h3>
+                <p>Nationwide delivery available.</p>
+            </div>
+            
+            <a href="https://wa.me/2340000000000"
+            class="whatsapp" target="_blank">
+            Chat With Us on WhatsApp
+            <p>09092432333 </p>
+            </a>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                placeholder="Enter your phone number" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject"
+                placeholder="Enter subject" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="5"
+                placeholder="Write your message here..."
+                required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+                <p id="response"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 H&T Collections. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        var contactForm = document.getElementById("contactForm");
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            var customerName = document.getElementById("name").value;
+            var response = document.getElementById("response");
+
+            response.textContent =
+                "Thank you, " + customerName +
+                "! Your message has been received.";
+
+            contactForm.reset();
+
+        });
+    </script>
+
+</body>
+</html>
